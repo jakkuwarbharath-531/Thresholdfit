@@ -120,20 +120,25 @@ export default function TopBar({
                   </div>
                 </div>
               </a>
-              <div className="p-2.5 rounded-xl flex items-start gap-2.5 mt-1 opacity-85">
-                <MapPin className="w-4 h-4 text-indigo-400 mt-0.5 shrink-0" />
+              <a
+                href="https://corridorfit-flame.vercel.app"
+                target="_blank"
+                rel="noreferrer"
+                className="p-2.5 rounded-xl flex items-start gap-2.5 mt-1 hover:bg-slate-500/10 transition"
+              >
+                <MapPin className="w-4 h-4 text-emerald-500 mt-0.5 shrink-0" />
                 <div className="min-w-0 flex-1">
                   <div className="text-xs font-semibold flex items-center justify-between gap-2">
                     <span>Corridor Spacing</span>
-                    <span className="px-1.5 py-0.5 text-[10px] rounded-full bg-indigo-500/15 text-indigo-500 shrink-0">
-                      CorridorFit
+                    <span className="inline-flex items-center gap-1 px-1.5 py-0.5 text-[10px] rounded-full bg-emerald-500/15 text-emerald-600 dark:text-emerald-400 shrink-0">
+                      Live <ExternalLink className="w-2.5 h-2.5" />
                     </span>
                   </div>
-                  <div className="text-[11px] mt-0.5 whitespace-nowrap" style={{ color: 'var(--text-muted)' }}>
-                    Max-min greedy · companion app
+                  <div className="text-[11px] mt-0.5 whitespace-nowrap" style={{ color: 'var(--text-secondary)' }}>
+                    Max-min greedy spacing · CorridorFit
                   </div>
                 </div>
-              </div>
+              </a>
             </div>
           )}
         </div>

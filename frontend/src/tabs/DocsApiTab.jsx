@@ -194,7 +194,18 @@ export default function DocsApiTab() {
             </div>
             <span className="text-[10.5px] font-mono-code px-2 py-0.5 rounded-full tf-subtle">T* F*</span>
           </div>
-          <div className="font-bold text-sm">Maximum Feasible Loop (CorridorFit)</div>
+          <div className="font-bold text-sm">
+            Maximum Feasible Loop (
+            <a
+              href="https://corridorfit-flame.vercel.app"
+              target="_blank"
+              rel="noreferrer"
+              className="underline decoration-dotted hover:text-cyan-500"
+            >
+              CorridorFit Live
+            </a>
+            )
+          </div>
           <pre className="tf-subtle rounded-xl p-3 text-[11px] font-mono-code overflow-x-auto leading-relaxed">
 {`while lo < hi:
     # ceil midpoint prevents hang!

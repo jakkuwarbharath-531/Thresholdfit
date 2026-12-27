@@ -126,7 +126,7 @@ export default function Sidebar({ activeTab, onSelect, collapsed, onToggle }) {
       {!collapsed && (
         <div className="p-3 m-3 rounded-xl bg-white/5 border border-white/10 text-[11px] text-slate-400 leading-relaxed">
           <div className="font-semibold text-slate-200 mb-0.5">ThresholdFit Trifecta</div>
-          Manifest Capacity · QueueFit (Live) &amp; CorridorFit.
+          Manifest Capacity · QueueFit &amp; CorridorFit (Live).
         </div>
       )}
     </aside>
